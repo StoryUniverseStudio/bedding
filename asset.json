@@ -1,31 +1,22 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.3.0/asset.schema.json",
   "schema": 1,
   "name": "bedding",
   "title": "Bedding",
   "description": "An adjustable set of dorm bedding for Blender: comforter, sheets and pillows, ready to lie on a bed.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/bedding",
-  "tags": [
-    "bed",
-    "bedding",
-    "bedroom",
-    "blanket",
-    "college",
-    "comforter",
-    "dorm",
-    "modern",
-    "pillow"
-  ],
+  "tags": ["bed", "bedding", "bedroom", "blanket", "college", "comforter", "dorm", "modern", "pillow"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
-  },
+  "blender": {"tested": "5.3"},
   "dependencies": {
     "open": {
-      "StoryUniverseStudio/cotton-fabric": "1.0.0"
+      "StoryUniverseStudio/bed-cover": "1.0.0",
+      "StoryUniverseStudio/cotton-fabric": "1.0.0",
+      "StoryUniverseStudio/mattress": "1.0.0",
+      "StoryUniverseStudio/pillow": "1.0.0"
     },
     "build": {
       "StoryUniverseStudio/bed-cover": "1.0.0",
@@ -33,5 +24,94 @@
       "StoryUniverseStudio/mattress": "1.0.0",
       "StoryUniverseStudio/pillow": "1.0.0"
     }
+  },
+  "interface": {
+    "offers": [
+      {
+        "name": "Bedding",
+        "kind": "collection",
+        "file": "Bedding.blend",
+        "settings": [
+          {"name": "Mattress length", "type": "number", "unit": "m", "default": 2.032, "min": 1.8, "max": 2.2},
+          {"name": "Mattress width", "type": "number", "unit": "m", "default": 0.914, "min": 0.75, "max": 1.55},
+          {"name": "Mattress height", "type": "number", "unit": "m", "default": 0.178, "min": 0.1, "max": 0.35},
+          {
+            "name": "Turned back",
+            "type": "number",
+            "unit": "m",
+            "default": 0.75,
+            "min": 0.3,
+            "max": 1.6,
+            "description": "How much of the comforter is folded down"
+          },
+          {"name": "Rumpled", "type": "number", "default": 0.5, "min": 0.0, "max": 1.5},
+          {
+            "name": "Crooked",
+            "type": "number",
+            "default": 0.15,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "How far from straight the comforter lies"
+          },
+          {"name": "Comforter thickness", "type": "number", "unit": "m", "default": 0.046, "min": 0.02, "max": 0.08},
+          {"name": "Pillows", "type": "integer", "default": 1, "min": 0, "max": 2},
+          {
+            "name": "Comforter colour",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "description": "0 navy plaid, 1 green plaid, 2 blue stripes, 3 burgundy, 4 grey, 5 cream"
+          },
+          {
+            "name": "Sheet colour",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "description": "0 white, 1 light blue, 2 cream, 3 grey"
+          },
+          {"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}
+        ]
+      }
+    ],
+    "ready_made": [
+      {"file": "Bedding - Hero.blend", "level": "Hero", "items": [{"name": "Bedding", "size": [2.0477, 1.2775, 0.548]}]},
+      {"file": "Bedding - Standard.blend", "level": "Standard", "items": [{"name": "Bedding", "size": [2.0475, 1.2623, 0.5455]}]},
+      {"file": "Bedding made - Hero.blend", "level": "Hero", "items": [{"name": "Bedding made", "size": [2.0893, 1.2725, 0.7505]}]},
+      {"file": "Bedding - Background.blend", "level": "Background", "items": [{"name": "Bedding", "size": [2.0452, 1.2503, 0.5384]}]},
+      {"file": "Bedding untidy - Hero.blend", "level": "Hero", "items": [{"name": "Bedding untidy", "size": [2.0477, 1.2879, 0.7481]}]},
+      {"file": "Bedding made - Standard.blend", "level": "Standard", "items": [{"name": "Bedding made", "size": [2.0854, 1.257, 0.7497]}]},
+      {
+        "file": "Bedding made - Background.blend",
+        "level": "Background",
+        "items": [{"name": "Bedding made", "size": [2.0853, 1.2406, 0.7439]}]
+      },
+      {
+        "file": "Bedding untidy - Standard.blend",
+        "level": "Standard",
+        "items": [{"name": "Bedding untidy", "size": [2.0475, 1.2789, 0.7471]}]
+      },
+      {
+        "file": "Bedding green plaid - Hero.blend",
+        "level": "Hero",
+        "items": [{"name": "Bedding green plaid", "size": [2.0477, 1.2768, 0.5895]}]
+      },
+      {
+        "file": "Bedding untidy - Background.blend",
+        "level": "Background",
+        "items": [{"name": "Bedding untidy", "size": [2.0452, 1.2599, 0.7374]}]
+      },
+      {
+        "file": "Bedding green plaid - Standard.blend",
+        "level": "Standard",
+        "items": [{"name": "Bedding green plaid", "size": [2.0475, 1.2648, 0.587]}]
+      },
+      {
+        "file": "Bedding green plaid - Background.blend",
+        "level": "Background",
+        "items": [{"name": "Bedding green plaid", "size": [2.0452, 1.2495, 0.58]}]
+      }
+    ]
   }
 }
