@@ -1,0 +1,148 @@
+{
+  "recipe": 1,
+  "name": "Bedding",
+  "size": 0.3,
+  "controls": [
+    {"name": "Mattress length", "as": "L", "default": 2.032, "min": 1.8, "max": 2.2, "unit": "m"},
+    {"name": "Mattress width", "as": "W", "default": 0.914, "min": 0.75, "max": 1.55, "unit": "m"},
+    {"name": "Mattress height", "as": "H", "default": 0.178, "min": 0.1, "max": 0.35, "unit": "m"},
+    {
+      "name": "Turned back",
+      "as": "B",
+      "default": 0.75,
+      "min": 0.3,
+      "max": 1.6,
+      "unit": "m",
+      "about": "How much of the comforter is folded down"
+    },
+    {"name": "Rumpled", "as": "R", "default": 0.5, "min": 0, "max": 1.5},
+    {"name": "Crooked", "as": "K", "default": 0.15, "min": -1, "max": 1, "about": "How far from straight the comforter lies"},
+    {"name": "Comforter thickness", "as": "T", "default": 0.046, "min": 0.02, "max": 0.08, "unit": "m"},
+    {"name": "Pillows", "as": "N", "default": 1, "min": 0, "max": 2},
+    {
+      "name": "Comforter colour",
+      "as": "C",
+      "default": 0,
+      "min": 0,
+      "max": 5,
+      "about": "0 navy plaid, 1 green plaid, 2 blue stripes, 3 burgundy, 4 grey, 5 cream"
+    },
+    {"name": "Sheet colour", "as": "S", "default": 0, "min": 0, "max": 3, "about": "0 white, 1 light blue, 2 cream, 3 grey"}
+  ],
+  "worked_out": {"TT": "=H+0.003", "OV": "=TT+(T*2.3+0.012 if B<0.62 else 0.004)"},
+  "parts": {"Mattress": "mattress/Mattress", "Bed cover": "bed-cover/Bed cover", "Pillow": "pillow/Pillow"},
+  "materials": {
+    "White cotton": "cotton-fabric/Cotton fabric",
+    "Light blue cotton": "cotton-fabric/Cotton fabric",
+    "Cream cotton": "cotton-fabric/Cotton fabric",
+    "Grey jersey": "cotton-fabric/Cotton fabric",
+    "Navy plaid cotton": "cotton-fabric/Cotton fabric",
+    "Green plaid cotton": "cotton-fabric/Cotton fabric",
+    "Blue striped cotton": "cotton-fabric/Cotton fabric",
+    "Burgundy cotton": "cotton-fabric/Cotton fabric",
+    "Navy jersey": "cotton-fabric/Cotton fabric",
+    "Green cotton": "cotton-fabric/Cotton fabric"
+  },
+  "pieces": [
+    {
+      "name": "fitted sheet",
+      "at": [0, 0, -0.001],
+      "part": "Mattress",
+      "settings": {
+        "Length": "=L-0.004",
+        "Width": "=W-0.004",
+        "Height": "=H+0.004",
+        "Piping width": 0.001,
+        "Puckers": 0.6,
+        "Creases": 0.6,
+        "Vents": 0,
+        "Dip": 0.009,
+        "Springs show": 0,
+        "Edge wear": 0.2,
+        "Dirt": 0
+      },
+      "materials": {
+        "Top cover": {"choose": "=S", "from": ["White cotton", "Light blue cotton", "Cream cotton", "Grey jersey"]},
+        "Side cover": {"choose": "=S", "from": ["White cotton", "Light blue cotton", "Cream cotton", "Grey jersey"]},
+        "Piping": {"choose": "=S", "from": ["White cotton", "Light blue cotton", "Cream cotton", "Grey jersey"]},
+        "Vent": {"choose": "=S", "from": ["White cotton", "Light blue cotton", "Cream cotton", "Grey jersey"]}
+      }
+    },
+    {
+      "name": "flat sheet",
+      "at": [0, 0, "=TT+0.004"],
+      "part": "Bed cover",
+      "settings": {
+        "Width": "=W+0.74",
+        "Length": "=L-0.06 if B<0.62 else L-0.3",
+        "Thickness": 0.0014,
+        "Quilting": "None",
+        "Mattress width": "=W+0.013",
+        "Mattress length": "=L+0.008",
+        "Edge roundness": 0.04,
+        "Turned back": 0,
+        "Sideways": 0.01,
+        "Turned": 0,
+        "Folds": 0.14,
+        "Rumpled": "=0.1+R*0.55",
+        "Seed": 3
+      },
+      "materials": {
+        "Front": {"choose": "=S", "from": ["White cotton", "Light blue cotton", "Cream cotton", "Grey jersey"]},
+        "Back": {"choose": "=S", "from": ["White cotton", "Light blue cotton", "Cream cotton", "Grey jersey"]}
+      }
+    },
+    {
+      "name": "comforter",
+      "at": [0, 0, "=TT+0.009"],
+      "part": "Bed cover",
+      "settings": {
+        "Width": "=W+0.813",
+        "Length": "=L+0.254",
+        "Thickness": "=T",
+        "Mattress width": "=W+0.02",
+        "Mattress length": "=L+0.01",
+        "Foot overhang": -0.045,
+        "Turned back": "=B",
+        "Sideways": "=K*0.1",
+        "Turned": "=K*0.06",
+        "Rumpled": "=0.1+R",
+        "Seed": 3
+      },
+      "materials": {
+        "Front": {
+          "choose": "=C",
+          "from": ["Navy plaid cotton", "Green plaid cotton", "Blue striped cotton", "Burgundy cotton", "Grey jersey", "Cream cotton"]
+        },
+        "Back": {"choose": "=C", "from": ["Navy jersey", "Green cotton", "Light blue cotton", "Burgundy cotton", "Grey jersey", "Cream cotton"]}
+      }
+    },
+    {
+      "name": "pillow 1",
+      "at": ["=L/2-0.27", 0.03, "=OV"],
+      "turn": [0, 0, -1.510796],
+      "part": "Pillow",
+      "settings": {"Dent": 0.3, "Wrinkles": "=0.5+R*0.4"},
+      "materials": {"Cover": {"choose": "=S", "from": ["White cotton", "Light blue cotton", "Cream cotton", "Grey jersey"]}},
+      "show": "=1 if 0<N else 0"
+    },
+    {
+      "name": "pillow 2",
+      "at": ["=L/2-0.27+-0.03", 0, "=OV+0.1"],
+      "turn": [0, 0, -1.670796],
+      "part": "Pillow",
+      "settings": {"Dent": 0.8, "Wrinkles": "=0.5+R*0.4", "Seed": 2},
+      "materials": {"Cover": {"choose": "=S", "from": ["White cotton", "Light blue cotton", "Cream cotton", "Grey jersey"]}},
+      "show": "=1 if 1<N else 0"
+    }
+  ],
+  "ready_made": [
+    {"name": "Bedding"},
+    {"name": "Bedding made", "settings": {"Turned back": 0.3, "Rumpled": 0.3, "Comforter colour": 3, "Pillows": 2}},
+    {
+      "name": "Bedding untidy",
+      "settings": {"Turned back": 1.05, "Rumpled": 1.1, "Crooked": 0.8, "Comforter colour": 2, "Sheet colour": 1, "Pillows": 2}
+    },
+    {"name": "Bedding green plaid", "settings": {"Comforter colour": 1, "Sheet colour": 2, "Turned back": 0.85, "Crooked": 0.4}}
+  ]
+}

@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.3.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.4.0/asset.schema.json",
   "schema": 1,
   "name": "bedding",
   "title": "Bedding",
   "description": "An adjustable set of dorm bedding for Blender: comforter, sheets and pillows, ready to lie on a bed.",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/bedding",
@@ -19,12 +19,14 @@
       "StoryUniverseStudio/pillow": "1.0.0"
     },
     "build": {
+      "StoryUniverseStudio/asset-format": "1.4.0",
       "StoryUniverseStudio/bed-cover": "1.0.0",
       "StoryUniverseStudio/cotton-fabric": "1.0.0",
       "StoryUniverseStudio/mattress": "1.0.0",
       "StoryUniverseStudio/pillow": "1.0.0"
     }
   },
+  "recipes": ["Bedding.json"],
   "interface": {
     "offers": [
       {
@@ -73,44 +75,6 @@
           },
           {"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}
         ]
-      }
-    ],
-    "ready_made": [
-      {"file": "Bedding - Hero.blend", "level": "Hero", "items": [{"name": "Bedding", "size": [2.0477, 1.2775, 0.548]}]},
-      {"file": "Bedding - Standard.blend", "level": "Standard", "items": [{"name": "Bedding", "size": [2.0475, 1.2623, 0.5455]}]},
-      {"file": "Bedding made - Hero.blend", "level": "Hero", "items": [{"name": "Bedding made", "size": [2.0893, 1.2725, 0.7505]}]},
-      {"file": "Bedding - Background.blend", "level": "Background", "items": [{"name": "Bedding", "size": [2.0452, 1.2503, 0.5384]}]},
-      {"file": "Bedding untidy - Hero.blend", "level": "Hero", "items": [{"name": "Bedding untidy", "size": [2.0477, 1.2879, 0.7481]}]},
-      {"file": "Bedding made - Standard.blend", "level": "Standard", "items": [{"name": "Bedding made", "size": [2.0854, 1.257, 0.7497]}]},
-      {
-        "file": "Bedding made - Background.blend",
-        "level": "Background",
-        "items": [{"name": "Bedding made", "size": [2.0853, 1.2406, 0.7439]}]
-      },
-      {
-        "file": "Bedding untidy - Standard.blend",
-        "level": "Standard",
-        "items": [{"name": "Bedding untidy", "size": [2.0475, 1.2789, 0.7471]}]
-      },
-      {
-        "file": "Bedding green plaid - Hero.blend",
-        "level": "Hero",
-        "items": [{"name": "Bedding green plaid", "size": [2.0477, 1.2768, 0.5895]}]
-      },
-      {
-        "file": "Bedding untidy - Background.blend",
-        "level": "Background",
-        "items": [{"name": "Bedding untidy", "size": [2.0452, 1.2599, 0.7374]}]
-      },
-      {
-        "file": "Bedding green plaid - Standard.blend",
-        "level": "Standard",
-        "items": [{"name": "Bedding green plaid", "size": [2.0475, 1.2648, 0.587]}]
-      },
-      {
-        "file": "Bedding green plaid - Background.blend",
-        "level": "Background",
-        "items": [{"name": "Bedding green plaid", "size": [2.0452, 1.2495, 0.58]}]
       }
     ]
   }
