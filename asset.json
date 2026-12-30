@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.4.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.6.0/asset.schema.json",
   "schema": 1,
   "name": "bedding",
   "title": "Bedding",
   "description": "An adjustable set of dorm bedding for Blender: comforter, sheets and pillows, ready to lie on a bed.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/bedding",
@@ -19,7 +19,7 @@
       "StoryUniverseStudio/pillow": "1.0.0"
     },
     "build": {
-      "StoryUniverseStudio/asset-format": "1.4.0",
+      "StoryUniverseStudio/asset-format": "1.6.1",
       "StoryUniverseStudio/bed-cover": "1.0.0",
       "StoryUniverseStudio/cotton-fabric": "1.0.0",
       "StoryUniverseStudio/mattress": "1.0.0",
@@ -63,7 +63,8 @@
             "default": 0,
             "min": 0,
             "max": 5,
-            "description": "0 navy plaid, 1 green plaid, 2 blue stripes, 3 burgundy, 4 grey, 5 cream"
+            "choices": ["Navy plaid", "Green plaid", "Blue stripes", "Burgundy", "Grey", "Cream"],
+            "description": "0 Navy plaid, 1 Green plaid, 2 Blue stripes, 3 Burgundy, 4 Grey, 5 Cream"
           },
           {
             "name": "Sheet colour",
@@ -71,7 +72,8 @@
             "default": 0,
             "min": 0,
             "max": 3,
-            "description": "0 white, 1 light blue, 2 cream, 3 grey"
+            "choices": ["White", "Light blue", "Cream", "Grey"],
+            "description": "0 White, 1 Light blue, 2 Cream, 3 Grey"
           },
           {"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}
         ]

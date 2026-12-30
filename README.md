@@ -39,8 +39,8 @@ Open `Bedding.blend`, select the **Bedding** empty and change its custom propert
 | Crooked | How far from straight, either way | -1 to 1 |
 | Comforter thickness | Where it's fullest | 20 to 80 mm |
 | Pillows | How many | 0 to 2 |
-| Comforter colour | 0 navy plaid, 1 green plaid, 2 blue stripes, 3 burgundy, 4 grey, 5 cream | 0 to 5 |
-| Sheet colour | 0 white, 1 light blue, 2 cream, 3 grey | 0 to 3 |
+| Comforter colour | The pattern or plain colour on top | 0 navy plaid, 1 green plaid, 2 blue stripes, 3 burgundy, 4 grey, 5 cream |
+| Sheet colour | Sheets and pillowcases | 0 white, 1 light blue, 2 cream, 3 grey |
 
 - **There's no mattress inside.** The fitted sheet is a closed shape, so none is needed. If you add one, make it about 15 mm smaller each way.
 - **It doesn't fall by itself.** Cloth isn't simulated, so it won't notice other things on the bed.
@@ -105,6 +105,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.1.0:** the recipe says where each part comes from. The tooltip of a setting with a fixed set of choices now lists them. It looks and works the same as before
 - **2.0.0:** now built from a recipe, `Bedding.json`, instead of its own scripts. The ready-made files are no longer stored here, because the recipe can build them. The adjustable bedding looks and works the same. The old files and scripts are in version 1.1.0
 - **1.1.0:** links to its parts instead of holding copies, so it needs their folders beside it too. Settings can now be changed where it is linked into another file. New **Shown** setting, which hides everything. It looks the same as before
 - **1.0.0:** first version

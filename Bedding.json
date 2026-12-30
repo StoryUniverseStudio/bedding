@@ -19,17 +19,16 @@
     {"name": "Crooked", "as": "K", "default": 0.15, "min": -1, "max": 1, "about": "How far from straight the comforter lies"},
     {"name": "Comforter thickness", "as": "T", "default": 0.046, "min": 0.02, "max": 0.08, "unit": "m"},
     {"name": "Pillows", "as": "N", "default": 1, "min": 0, "max": 2},
-    {
-      "name": "Comforter colour",
-      "as": "C",
-      "default": 0,
-      "min": 0,
-      "max": 5,
-      "about": "0 navy plaid, 1 green plaid, 2 blue stripes, 3 burgundy, 4 grey, 5 cream"
-    },
-    {"name": "Sheet colour", "as": "S", "default": 0, "min": 0, "max": 3, "about": "0 white, 1 light blue, 2 cream, 3 grey"}
+    {"name": "Comforter colour", "as": "C", "default": 0, "min": 0, "max": 5, "choices": [{"value": 0, "name": "Navy plaid"}, {"value": 1, "name": "Green plaid"}, {"value": 2, "name": "Blue stripes"}, {"value": 3, "name": "Burgundy"}, {"value": 4, "name": "Grey"}, {"value": 5, "name": "Cream"}]},
+    {"name": "Sheet colour", "as": "S", "default": 0, "min": 0, "max": 3, "choices": [{"value": 0, "name": "White"}, {"value": 1, "name": "Light blue"}, {"value": 2, "name": "Cream"}, {"value": 3, "name": "Grey"}]}
   ],
   "worked_out": {"TT": "=H+0.003", "OV": "=TT+(T*2.3+0.012 if B<0.62 else 0.004)"},
+  "uses": {
+    "bed-cover": "github:StoryUniverseStudio/bed-cover",
+    "cotton-fabric": "github:StoryUniverseStudio/cotton-fabric",
+    "mattress": "github:StoryUniverseStudio/mattress",
+    "pillow": "github:StoryUniverseStudio/pillow"
+  },
   "parts": {"Mattress": "mattress/Mattress", "Bed cover": "bed-cover/Bed cover", "Pillow": "pillow/Pillow"},
   "materials": {
     "White cotton": "cotton-fabric/Cotton fabric",
