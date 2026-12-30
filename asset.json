@@ -4,7 +4,7 @@
   "name": "bedding",
   "title": "Bedding",
   "description": "An adjustable set of dorm bedding for Blender: comforter, sheets and pillows, ready to lie on a bed.",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/bedding",
@@ -15,14 +15,14 @@
     "open": {
       "StoryUniverseStudio/bed-cover": "1.0.0",
       "StoryUniverseStudio/cotton-fabric": "1.0.0",
-      "StoryUniverseStudio/mattress": "1.0.0",
+      "StoryUniverseStudio/mattress": "1.0.1",
       "StoryUniverseStudio/pillow": "1.0.0"
     },
     "build": {
       "StoryUniverseStudio/asset-format": "1.6.1",
       "StoryUniverseStudio/bed-cover": "1.0.0",
       "StoryUniverseStudio/cotton-fabric": "1.0.0",
-      "StoryUniverseStudio/mattress": "1.0.0",
+      "StoryUniverseStudio/mattress": "1.0.1",
       "StoryUniverseStudio/pillow": "1.0.0"
     }
   },
