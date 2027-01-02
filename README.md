@@ -105,6 +105,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.1.4:** now lists Mattress 1.1.1. It looks and works the same as before
 - **2.1.3:** now lists Cotton fabric 1.1.0, which adds fabrics for clothes. The bedding is the same
 - **2.1.2:** its file list names the newest version of every part, and its recipe passes the new check on moving parts. It looks and works the same as before
 - **2.1.1:** now lists Mattress 1.0.1. The Blender files are the same
